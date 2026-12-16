@@ -1,6 +1,6 @@
 # Ramy Mohamed
 
-Backend developer in Mansoura, Egypt. I build APIs in Node.js and TypeScript: Express and NestJS on top of PostgreSQL with Prisma, or MongoDB with Mongoose, with Redis and Docker where the project needs them.
+Backend developer. I build APIs in Node.js and TypeScript: Express and NestJS on top of PostgreSQL with Prisma, or MongoDB with Mongoose, with Redis and Docker where the project needs them.
 
 Right now most of my work is on **Nexora**, a learning platform for 10-18 year olds that a small team and I are building in the open, and on **InvoiceDesk**, an invoicing app for freelancers.
 
