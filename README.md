@@ -1,6 +1,6 @@
 # Ramy Mohamed
 
-**Full-stack web developer.** I build Arabic-first applications on Node.js, TypeScript and PostgreSQL: the database, the API, and the screen someone stands in front of all day.
+**Backend and full-stack developer.** I build complete systems on Node.js, TypeScript and PostgreSQL, from the database and the API to the final screen, with Arabic-first interfaces done right.
 
 Portfolio: **[ramymohamed1.github.io](https://ramymohamed1.github.io/)** · Email: **[ramyelkot9@gmail.com](mailto:ramyelkot9@gmail.com)**
 
